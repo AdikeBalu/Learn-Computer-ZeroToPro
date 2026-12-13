@@ -1,0 +1,25 @@
+{
+  "name": "Zero-to-Pro Computer & Internet Learning Guide",
+  "short_name": "Zero-to-Pro",
+  "description": "102 bite-sized Windows 11 & Internet micro-lessons, 17 zoomable SVG diagrams, and 5 offline practice labs.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090e1a",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
